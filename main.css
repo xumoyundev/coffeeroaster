@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    background-color: white;
+}
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-list{
+    display: flex;
+    gap: 34px;
+
+}
+.logo{
+    margin: 44px 0;
+}
+.navbar-item{
+    color: #83888F;
+}
+.hero{
+    background-image: url("./images/about\ bcg.svg" );
+    height: 450px;
+}
+.hero-cover{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    top: 137px;
+    left: 85px;
+}
+.hero-title{
+    color: #FEFCF7;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    margin-bottom: 24px;
+
+}
+.hero-text{
+    width: 445px;
+    color: #FEFCF7;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+
+}
+.about{
+    width: 1110;
+    height: 520;
+    margin: 168px 85px;
+    display: flex;
+    align-items: center;
+}
+.about-title-text{
+    margin-left: 125px;
+}
+.about-title{
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    margin-bottom: 32px;
+}
+.about-text{
+    color: #333D4B;
+}
+.ads{
+    display: flex;
+    background-color: #2C343E;
+    margin-top: 250px;
+}
+.ads-title{
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: #FEFCF7;
+    margin-bottom: 32px;
+}
+.ads-text{
+    width: 540px;
+    font-family: Barlow;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #FEFCF7;
+}
+.ads-title-text{
+    margin: 100px 85px;
+}
+.ads-img{
+    position: relative;
+    bottom: 80px;
+}
+.info{
+    margin: 168px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.footer{
+    background-color: #2C343E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.footer-logo{
+    margin: 47px 85px;
+}
+.footer-icons{
+    margin-right: 85px;
+    display: flex;
+    gap: 24px;
+}
+
